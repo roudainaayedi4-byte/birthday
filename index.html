@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HANEWW'S BIRTHDAY 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING BACKGROUND DECORATIONS -->
+    <div class="floating-hearts" aria-hidden="true">
+        💗 ✨ 💕 🎀 💖 ✨ 💗 🎂 💕
+    </div>
+
+    <!-- MUSIC CONTROL -->
+    <button id="musicButton" class="music-button">
+        🎵 Play our vibes
+    </button>
+
+    <audio id="backgroundMusic" loop>
+        <source src="assets/background-music.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- INTRO SCREEN -->
+    <section id="intro" class="screen hero">
+
+        <div class="sticker">🎀💗🎀</div>
+
+        <p class="small-title">ATTENTION EVERYONE!!!</p>
+
+        <h1 class="main-title">
+            IT'S HANEWW'S
+            <span>BIRTHDAY!!</span>
+        </h1>
+
+        <p class="subtitle">
+            The world has officially survived another year
+            of this absolute menace. 😭
+        </p>
+
+        <div class="warning-box">
+            ⚠️ WARNING ⚠️<br>
+            Excessive cuteness, terrible jokes, and emotional
+            damage ahead.
+        </div>
+
+        <button class="big-button" onclick="startParty()">
+            ENTER THE CHAOS 🎉
+        </button>
+
+        <p class="tiny-text">Made with love and approximately 947 brain cells.</p>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="birthdayContent" class="hidden">
+
+        <!-- NAVIGATION -->
+        <nav class="navigation">
+            <a href="#welcome">Home</a>
+            <a href="#roast">Roast</a>
+            <a href="#memories">Memories</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#letter">Letter</a>
+        </nav>
+
+
+        <!-- WELCOME -->
+        <section id="welcome" class="section hero-card">
+
+            <div class="sparkles">✨ 💗 ✨</div>
+
+            <p class="small-title">THE MAIN CHARACTER HAS ARRIVED</p>
+
+            <h2>Happy Birthday, Haneww! 🥹</h2>
+
+            <p>
+                Welcome to your very own birthday website, made for
+                the cutest, funniest, most chaotic human ever.
+            </p>
+
+            <p>
+                Today is all about YOU. Your laugh, your jokes,
+                your adorable personality, and all the ridiculous
+                moments that make our friendship special.
+            </p>
+
+            <div class="emoji-line">👑 🎂 💋 🎀 💗 👑</div>
+
+            <button class="pink-button" onclick="showRandomCompliment()">
+                Tell me something nice 💌
+            </button>
+
+            <p id="compliment" class="result-message"></p>
+
+        </section>
+
+
+        <!-- ROAST SECTION -->
+        <section id="roast" class="section">
+
+            <p class="small-title">A VERY SERIOUS INVESTIGATION</p>
+
+            <h2>Let's Talk About You. 💀</h2>
+
+            <p>
+                Haneww, bestie, please explain yourself.
+                The allegations are getting serious.
+            </p>
+
+            <div class="card-grid">
+
+                <article class="fun-card">
+                    <div class="card-emoji">🤡</div>
+                    <h3>Professional Clown</h3>
+                    <p>
+                        Somehow you can turn the most normal
+                        conversation into absolute nonsense.
+                    </p>
+                    <button class="pink-button"
+                            onclick="revealRoast(0)">
+                        EXPOSE ME
+                    </button>
+                    <p class="roast-result"></p>
+                </article>
+
+                <article class="fun-card">
+                    <div class="card-emoji">😭</div>
+                    <h3>Chaos Department</h3>
+                    <p>
+                        If peace and quiet were a person,
+                        you would personally ruin their day.
+                    </p>
+                    <button class="pink-button"
+                            onclick="revealRoast(1)">
+                        EXPOSE ME
+                    </button>
+                    <p class="roast-result"></p>
+                </article>
+
+                <article class="fun-card">
+                    <div class="card-emoji">💗</div>
+                    <h3>Too Adorable</h3>
+                    <p>
+                        Unfortunately, you are so cute that
+                        nobody can stay mad at you for long.
+                    </p>
+                    <button class="pink-button"
+                            onclick="revealRoast(2)">
+                        EXPOSE ME
+                    </button>
+                    <p class="roast-result"></p>
+                </article>
+
+            </div>
+
+            <p class="disclaimer">
+                Disclaimer: this roast is made with approximately
+                100% love and 0% legal responsibility.
+            </p>
+
+        </section>
+
+
+        <!-- FRIENDSHIP APPRECIATION -->
+        <section class="section friendship-section">
+
+            <p class="small-title">OFFICIAL FRIENDSHIP STATISTICS</p>
+
+            <h2>Our Friendship in Numbers 📊</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span class="stat-number">∞</span>
+                    <p>Laughs</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <p>Chaos</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">0</span>
+                    <p>Normal conversations</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">∞</span>
+                    <p>Love for you</p>
+                </div>
+
+            </div>
+
+            <p class="tiny-text">
+                These statistics have been scientifically verified
+                by absolutely nobody.
+            </p>
+
+        </section>
+
+
+        <!-- MEMORY SECTION -->
+        <section id="memories" class="section">
+
+            <p class="small-title">A MOMENT FOR THE HISTORY BOOKS</p>
+
+            <h2>Remember This Legendary Moment? 🎤</h2>
+
+            <div class="memory-card">
+
+                <div class="memory-emoji">🎶🤡🎤</div>
+
+                <h3>CRAZY بالهبلة</h3>
+
+                <p>
+                    THE FREESTYLE. THE ENERGY. THE PURE NONSENSE.
+                </p>
+
+                <p>
+                    We really sat there and made a whole freestyle
+                    called "crazy بالهبلة". Like, who gave us
+                    permission to be this ridiculous? 😭
+                </p>
+
+                <p>
+                    Honestly, this belongs in a museum.
+                    Future generations need to understand our
+                    level of unseriousness.
+                </p>
+
+                <audio class="memory-audio" controls>
+                    <source src="assets/freestyle.mp3" type="audio/mpeg">
+                    Your browser does not support this audio.
+                </audio>
+
+                <p class="tiny-text">
+                    Add your freestyle recording as
+                    <strong>assets/freestyle.mp3</strong>.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+        <section class="section">
+
+            <p class="small-title">THE CUTEST HUMAN GALLERY</p>
+
+            <h2>HANEWW: THE ICONIC COLLECTION 📸</h2>
+
+            <p>
+                Proof that the universe occasionally gets
+                something ridiculously right.
+            </p>
+
+            <div class="gallery">
+
+                <figure class="photo-card">
+                    <img src="assets/photo1.jpg.jpg"
+                         alt="A favorite photo of Haneww">
+                    <figcaption>
+                        Exhibit A: The Main Character 💅
+                    </figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="assets/photo2.jpg.jpg"
+                         alt="A favorite friendship photo">
+                    <figcaption>
+                        Exhibit B: Certified Chaos 💀
+                    </figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="assets/photo3.jpg.jpg"
+                         alt="Another favorite memory">
+                    <figcaption>
+                        Exhibit C: Too Cute to Handle 💗
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p class="tiny-text">
+                Replace these pictures with your own favorite
+                photos, bestie!
+            </p>
+
+        </section>
+
+
+        <!-- VIDEO SECTION -->
+        <section class="section video-section">
+
+            <p class="small-title">ROLL THE FOOTAGE</p>
+
+            <h2>Our Cinematic Universe 🎬</h2>
+
+            <p>
+                Every friendship deserves a documentary.
+                Ours deserves an entire Netflix series.
+            </p>
+
+            <video controls class="friendship-video">
+                <source src="assets/memory-video.mp3.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+
+            <p class="tiny-text">
+                Add your video as
+                <strong>assets/memory-video.mp4</strong>.
+            </p>
+
+        </section>
+
+
+        <!-- QUIZ -->
+        <section id="quiz" class="section quiz-section">
+
+            <p class="small-title">VERY IMPORTANT EXAMINATION</p>
+
+            <h2>THE BESTIE TEST 📝</h2>
+
+            <p>
+                Let's see whether you deserve your bestie
+                certification, Haneww.
+            </p>
+
+            <div id="quizBox" class="quiz-box">
+
+                <div class="quiz-top">
+                    <span id="questionCounter">Question 1 of 5</span>
+                    <span id="scoreDisplay">Score: 0</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+
+                <h3 id="questionText">Question goes here</h3>
+
+                <div id="answerButtons" class="answer-buttons"></div>
+
+                <p id="quizFeedback" class="quiz-feedback"></p>
+
+                <button id="nextQuestionButton"
+                        class="pink-button hidden"
+                        onclick="nextQuestion()">
+                    NEXT QUESTION ➡️
+                </button>
+
+            </div>
+
+            <div id="quizResult" class="quiz-result hidden">
+
+                <div class="big-result-emoji">🏆</div>
+
+                <h3 id="quizResultTitle">RESULTS ARE IN!</h3>
+
+                <p id="quizResultText"></p>
+
+                <button class="pink-button" onclick="restartQuiz()">
+                    RETAKE THE EXAM 😭
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- WOULD YOU RATHER -->
+        <section class="section">
+
+            <p class="small-title">CHOOSE YOUR DESTINY</p>
+
+            <h2>Would You Rather? 👀</h2>
+
+            <p>There are no wrong answers. Except maybe yours.</p>
+
+            <div class="choice-card">
+
+                <h3 id="choiceQuestion">
+                    Choose your birthday destiny.
+                </h3>
+
+                <div class="choice-buttons">
+                    <button class="pink-button"
+                            onclick="makeChoice(0)">
+                        Be famous and chaotic 🌟
+                    </button>
+
+                    <button class="pink-button"
+                            onclick="makeChoice(1)">
+                        Be rich and chaotic 💸
+                    </button>
+                </div>
+
+                <p id="choiceResult" class="result-message"></p>
+
+                <button class="small-button"
+                        onclick="nextChoiceQuestion()">
+                    NEXT DILEMMA 🔄
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIRTUAL CAKE -->
+        <section class="section cake-section">
+
+            <p class="small-title">THE MOMENT HAS ARRIVED</p>
+
+            <h2>Make a Birthday Wish! 🎂</h2>
+
+            <p>
+                Close your eyes, make a wish, and press the button.
+                Yes, I am being serious for once.
+            </p>
+
+            <div id="cake" class="cake" aria-label="Birthday cake">
+
+                <div class="candle">
+                    <div id="flame" class="flame"></div>
+                </div>
+
+                <div class="icing"></div>
+
+                <div class="cake-layer cake-top"></div>
+                <div class="cake-layer cake-bottom"></div>
+
+                <div class="cake-decoration">💗 💗 💗</div>
+
+            </div>
+
+            <button id="wishButton"
+                    class="big-button"
+                    onclick="makeWish()">
+                BLOW OUT THE CANDLE! 🌬️
+            </button>
+
+            <p id="wishMessage" class="result-message"></p>
+
+            <button id="relightButton"
+                    class="pink-button hidden"
+                    onclick="relightCandle()">
+                LIGHT IT AGAIN 🔥
+            </button>
+
+        </section>
+
+
+        <!-- HEARTFELT LETTER -->
+        <section id="letter" class="section letter-section">
+
+            <p class="small-title">OKAY, ENOUGH NONSENSE FOR A SECOND</p>
+
+            <h2>A Letter for My Haneww 💌</h2>
+
+            <div class="letter-paper">
+
+                <p class="letter-greeting">
+                    To my Haneww, my Haneww, my Haneww... 💗
+                </p>
+
+                <p>
+                    In my entire life, I have never met someone
+                    as cute, funny, honest, perfect, and true as you.
+                    You have such a special place in my heart, and
+                    I hope you know how much you mean to me.
+                </p>
+
+                <p>
+                    Our friendship is one of those things I never
+                    want to take for granted. From our stupid jokes
+                    to our random conversations and the moments
+                    when we laugh at absolutely nothing, you make
+                    life so much more beautiful.
+                </p>
+
+                <p>
+                    And please, let us never forget our legendary
+                    freestyle, "crazy بالهبلة". We genuinely need
+                    to be studied by scientists. 😭
+                </p>
+
+                <p>
+                    I hope we keep making memories together for
+                    years and years. I hope we keep laughing until
+                    our stomachs hurt, supporting each other through
+                    hard days, celebrating every little win, and
+                    being our weird little selves without feeling
+                    like we need to change.
+                </p>
+
+                <p>
+                    I wish you a year full of joy, happiness,
+                    beautiful surprises, success, peace, and all
+                    the love you deserve. May your heart always
+                    have reasons to smile, and may you never forget
+                    how loved and appreciated you are.
+                </p>
+
+                <p>
+                    Thank you for being YOU. Never let the world
+                    make you believe that your beautiful personality
+                    is anything less than special.
+                </p>
+
+                <p>
+                    I love you always, bestie. Here's to our
+                    friendship lasting forever. No expiration date.
+                    No cancellation policy. No refunds. 💗
+                </p>
+
+                <p class="letter-signature">
+                    Forever your partner in chaos,<br>
+                    your bestie who loves you SO MUCH. 🎀
+                </p>
+
+            </div>
+
+            <button class="big-button" onclick="revealSecret()">
+                ONE LAST SECRET... 🤫
+            </button>
+
+            <div id="secretMessage" class="secret-message hidden">
+
+                <h3>HANEEEWWWW 😭💗</h3>
+
+                <p>
+                    If I could choose all over again, I would still
+                    choose this friendship. Thank you for being
+                    one of my favorite people.
+                </p>
+
+                <p>
+                    Happy birthday, my girl. Keep being the cutest
+                    little menace on this planet.
+                </p>
+
+                <div class="emoji-line">I LOVE YOUUUU 💗💗💗</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINALE -->
+        <section class="section finale">
+
+            <div class="finale-emoji">🎂🎉👑💗🎉🎂</div>
+
+            <h2>HAPPY BIRTHDAY, HANEWW!</h2>
+
+            <p>
+                May your new year be as iconic as you are.
+            </p>
+
+            <p class="final-message">
+                Best friends today, tomorrow, and hopefully
+                when we're old ladies still laughing at the
+                stupidest things imaginable. 😭
+            </p>
+
+            <button class="big-button" onclick="finalSurprise()">
+                ONE MORE TIME!! 🎉
+            </button>
+
+            <p class="tiny-text">
+                Website made with approximately 1000% love.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- POP-UP MESSAGE -->
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+
+            <button class="close-popup"
+                    onclick="closePopup()"
+                    aria-label="Close popup">
+                ✕
+            </button>
+
+            <div id="popupEmoji" class="popup-emoji">💗</div>
+
+            <h2 id="popupTitle">SURPRISE!</h2>
+
+            <p id="popupText"></p>
+
+            <button class="pink-button" onclick="closePopup()">
+                AWWW OKAY 💗
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- CONFETTI CONTAINER -->
+    <div id="confettiContainer" aria-hidden="true"></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
